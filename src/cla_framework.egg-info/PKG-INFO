@@ -1,0 +1,25 @@
+Metadata-Version: 2.4
+Name: cla-framework
+Version: 0.1.0
+Summary: Conscious Learning Architecture (CLA) - A metacognitive machine learning framework
+Author-email: Your Name <you@example.com>
+License: MIT
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: numpy
+Requires-Dist: scikit-learn
+Requires-Dist: matplotlib
+Dynamic: license-file
+
+# CLA Framework (Minimal)
+
+This is a minimal, pip-installable **Conscious Learning Architecture (CLA)** prototype library.
+It provides a small CLAEngine, policies, learners (sklearn), explainers and metrics.
+
+Install locally for development:
+```bash
+pip install -e .
+```
+
+Example usage in `examples/demo_digits.py`.
